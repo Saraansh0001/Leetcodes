@@ -448,6 +448,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/Saraansh0001/Leetcodes/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Saraansh0001/Leetcodes/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Saraansh0001/Leetcodes/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Saraansh0001/Leetcodes/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Saraansh0001/Leetcodes/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Saraansh0001/Leetcodes/tree/master/1267-count-servers-that-communicate) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Saraansh0001/Leetcodes/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -498,6 +499,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Saraansh0001/Leetcodes/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Saraansh0001/Leetcodes/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Saraansh0001/Leetcodes/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/Saraansh0001/Leetcodes/tree/master/2685-count-the-number-of-complete-components) |
@@ -625,6 +627,7 @@
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Saraansh0001/Leetcodes/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/Saraansh0001/Leetcodes/tree/master/3620-network-recovery-pathways) |
 ## Depth-First Search
 |  |
@@ -632,6 +635,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Saraansh0001/Leetcodes/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Saraansh0001/Leetcodes/tree/master/0144-binary-tree-preorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/Saraansh0001/Leetcodes/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Saraansh0001/Leetcodes/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Saraansh0001/Leetcodes/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Saraansh0001/Leetcodes/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Saraansh0001/Leetcodes/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -1061,4 +1065,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Saraansh0001/Leetcodes/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Saraansh0001/Leetcodes/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
