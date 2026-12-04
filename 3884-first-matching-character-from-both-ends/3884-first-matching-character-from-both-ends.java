@@ -1,4 +1,3 @@
-
 class Solution {
     public int firstMatchingIndex(String s) {
         int n = s.length();
