@@ -100,6 +100,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Saraansh0001/Leetcodes/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Saraansh0001/Leetcodes/tree/master/2104-sum-of-subarray-ranges) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/Saraansh0001/Leetcodes/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Saraansh0001/Leetcodes/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Saraansh0001/Leetcodes/tree/master/2256-minimum-average-difference) |
@@ -880,6 +881,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Saraansh0001/Leetcodes/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Saraansh0001/Leetcodes/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Saraansh0001/Leetcodes/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2104-sum-of-subarray-ranges](https://github.com/Saraansh0001/Leetcodes/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Saraansh0001/Leetcodes/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Saraansh0001/Leetcodes/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Saraansh0001/Leetcodes/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -891,6 +893,7 @@
 | [0503-next-greater-element-ii](https://github.com/Saraansh0001/Leetcodes/tree/master/0503-next-greater-element-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Saraansh0001/Leetcodes/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Saraansh0001/Leetcodes/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2104-sum-of-subarray-ranges](https://github.com/Saraansh0001/Leetcodes/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Saraansh0001/Leetcodes/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Saraansh0001/Leetcodes/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Segment Tree
