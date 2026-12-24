@@ -558,6 +558,7 @@
 | [0069-sqrtx](https://github.com/Saraansh0001/Leetcodes/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/Saraansh0001/Leetcodes/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/Saraansh0001/Leetcodes/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Saraansh0001/Leetcodes/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Saraansh0001/Leetcodes/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Saraansh0001/Leetcodes/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Saraansh0001/Leetcodes/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -804,6 +805,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Saraansh0001/Leetcodes/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Saraansh0001/Leetcodes/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
