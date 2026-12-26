@@ -1,4 +1,3 @@
-
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
         boolean[] arr = new boolean[101];
