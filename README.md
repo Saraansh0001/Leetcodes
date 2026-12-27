@@ -354,6 +354,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Saraansh0001/Leetcodes/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Saraansh0001/Leetcodes/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Saraansh0001/Leetcodes/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Saraansh0001/Leetcodes/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Saraansh0001/Leetcodes/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -624,6 +625,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/Saraansh0001/Leetcodes/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Saraansh0001/Leetcodes/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Saraansh0001/Leetcodes/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Saraansh0001/Leetcodes/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -871,6 +873,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Saraansh0001/Leetcodes/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Saraansh0001/Leetcodes/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saraansh0001/Leetcodes/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Saraansh0001/Leetcodes/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
