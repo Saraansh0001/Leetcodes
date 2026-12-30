@@ -95,6 +95,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Saraansh0001/Leetcodes/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Saraansh0001/Leetcodes/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Saraansh0001/Leetcodes/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Saraansh0001/Leetcodes/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Saraansh0001/Leetcodes/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -256,6 +257,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Saraansh0001/Leetcodes/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Saraansh0001/Leetcodes/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Saraansh0001/Leetcodes/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/Saraansh0001/Leetcodes/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2262-total-appeal-of-a-string](https://github.com/Saraansh0001/Leetcodes/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2295-replace-elements-in-an-array) |
@@ -325,6 +327,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/Saraansh0001/Leetcodes/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/Saraansh0001/Leetcodes/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Saraansh0001/Leetcodes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Saraansh0001/Leetcodes/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Saraansh0001/Leetcodes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Saraansh0001/Leetcodes/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -463,6 +466,7 @@
 | [1267-count-servers-that-communicate](https://github.com/Saraansh0001/Leetcodes/tree/master/1267-count-servers-that-communicate) |
 | [1399-count-largest-group](https://github.com/Saraansh0001/Leetcodes/tree/master/1399-count-largest-group) |
 | [2029-stone-game-ix](https://github.com/Saraansh0001/Leetcodes/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saraansh0001/Leetcodes/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/Saraansh0001/Leetcodes/tree/master/2183-count-array-pairs-divisible-by-k) |
 | [2404-most-frequent-even-element](https://github.com/Saraansh0001/Leetcodes/tree/master/2404-most-frequent-even-element) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Saraansh0001/Leetcodes/tree/master/2506-count-pairs-of-similar-strings) |
